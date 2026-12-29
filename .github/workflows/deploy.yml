@@ -10,8 +10,8 @@ jobs:
   test:
     env:
       MONGODB_CLUSTER_ADDRESS: cluster0.xfipyol.mongodb.net
-      MONGODB_USERNAME: piyushmotwani1230_db_user
-      MONGODB_PASSWORD: eLZKDtjhJglovoZl
+      MONGODB_USERNAME: ${{ secrets.MONGODB_USERNAME }}
+      MONGODB_PASSWORD: ${{ secrets.MONGODB_PASSWORD }}
       PORT: 8080
     runs-on: ubuntu-latest
     steps:
@@ -29,11 +29,11 @@ jobs:
       - name: Run tests
         run: npm test
       - name: Output information
-        run: 'echo "MONGODB_USER: ${{ env.MONDODB_USERNAME }} "'
+        run: 'echo "MONGODB_USER: ${{ env.MONGODB_USERNAME }} "'
   deploy:
     needs: test
     runs-on: ubuntu-latest
     steps:
       - name: Output information
         run: |        
-          echo 'echo "MONGODB_USER: ${{ env.MONDODB_USERNAME }}"'
+          echo 'echo "MONGODB_USER: ${{ env.MONGODB_USERNAME }}"'
