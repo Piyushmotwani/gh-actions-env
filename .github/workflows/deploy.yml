@@ -10,7 +10,7 @@ jobs:
   test:
     env:
       MONGODB_CLUSTER_ADDRESS: cluster0.xfipyol.mongodb.net
-      MONDODB_USERNAME: piyushmotwani1230_db_user
+      MONGODB_USERNAME: piyushmotwani1230_db_user
       MONGODB_PASSWORD: eLZKDtjhJglovoZl
       PORT: 8080
     runs-on: ubuntu-latest
